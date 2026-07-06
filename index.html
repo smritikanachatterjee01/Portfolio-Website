@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smritikana Chatterjee | Software Developer Portfolio</title>
+<meta name="description" content="Smritikana Chatterjee — MCA Student & Software Developer specializing in React.js, JavaScript and full-stack web development. View projects, experience, and contact details.">
+<meta name="keywords" content="Smritikana Chatterjee, Software Developer, React Developer, MCA, Web Development, Portfolio">
+<meta name="author" content="Smritikana Chatterjee">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Smritikana Chatterjee | Software Developer Portfolio">
+<meta property="og:description" content="MCA Student & Software Developer building clean, user-friendly web applications.">
+<meta property="og:type" content="website">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🟢</text></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Smritikana Chatterjee home">
+      <span class="logo-bracket">&lt;</span>SC<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#certifications" class="nav-link">Certs</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-bg-grid" aria-hidden="true"></div>
+  <div class="hero-inner">
+
+    <div class="hero-text" data-aos>
+      <p class="eyebrow"><span class="dot-live"></span> Available for opportunities</p>
+
+      <h1 class="hero-name">Smritikana Chatterjee</h1>
+
+      <div class="hero-role">
+        <span class="role-static">I'm a </span>
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-intro">
+        Motivated and detail-oriented developer who enjoys building user-friendly applications
+        from the ground up. Currently pursuing my MCA while working as a Web Development Intern —
+        passionate about clean code, thoughtful problem-solving, and shipping reliable software.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-diagram-project"></i> View Projects
+        </a>
+        <a href="assets/Smritikana_Chatterjee_cv_updated.pdf" download class="btn btn-outline">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Contact Me <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-social">
+        <a href="https://github.com/smritikanachatterjee01" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/smritikana-chatterjee-11742b272/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:smritikanachatterjee001@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+<div class="hero-visual" data-aos data-aos-delay="150">
+  <div class="photo-card">
+    <div class="photo-ring"></div>
+
+    <div class="photo-placeholder">
+      <img src="assets/profile.jpg" alt="Smritikana Chatterjee">
+    </div>
+
+    <div class="floating-chip chip-1">
+      <i class="fa-brands fa-react"></i> React.js
+    </div>
+    <div class="floating-chip chip-2">
+      <i class="fa-solid fa-database"></i> MySQL
+    </div>
+    <div class="floating-chip chip-3">
+      <i class="fa-brands fa-java"></i> Java
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span>scroll</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-label">// 01 about</p>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-grid" data-aos>
+      <div class="about-text">
+        <p>
+          I'm a motivated and detail-oriented developer with hands-on experience building
+          user-friendly applications and full-stack solutions. My work spans frontend interfaces
+          built with React.js and Tailwind CSS, backend logic in Java and JavaScript, and
+          relational databases designed for real-world reliability.
+        </p>
+        <p>
+          I'm currently in the final year of my <strong>Master of Computer Applications</strong> at the
+          Institute of Engineering and Management, Kolkata, while working as a
+          <strong>Web Development Intern</strong> at Pinnacle Labs — where I build responsive UI components,
+          integrate REST APIs, and collaborate with a team using Git and GitHub.
+        </p>
+        <p>
+          What drives me is clean code and good problem-solving: I like taking a feature from a
+          rough idea to a polished, dependable piece of software, and I'm always looking for the
+          next challenge to grow as an engineer.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num" data-count="5" data-suffix="+">0</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="8" data-decimal="66">0</span>
+            <span class="stat-label">MCA CGPA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-side">
+        <div class="info-card">
+          <h3>Quick Facts</h3>
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot"></i> Dankuni, Hooghly, West Bengal, India</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> MCA @ IEM Kolkata</li>
+            <li><i class="fa-solid fa-briefcase"></i> Web Dev Intern @ Pinnacle Labs</li>
+            <li><i class="fa-solid fa-language"></i> Open to Remote / Hybrid roles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <p class="section-label">// 02 skills</p>
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-sub">Languages, frameworks and tools I use to build complete applications.</p>
+
+    <div class="skills-grid" data-aos>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-code"></i> Programming Languages</h3>
+        <div class="badge-row">
+          <span class="badge">C</span>
+          <span class="badge">Java</span>
+          <span class="badge">JavaScript (ES6+)</span>
+          <span class="badge">HTML5</span>
+          <span class="badge">CSS3</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-display"></i> Frontend</h3>
+        <div class="badge-row">
+          <span class="badge">React.js</span>
+          <span class="badge">Tailwind CSS</span>
+          <span class="badge">Bootstrap</span>
+          <span class="badge">Responsive Design</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-server"></i> Backend</h3>
+        <div class="badge-row">
+          <span class="badge">REST APIs</span>
+          <span class="badge">JSP / Servlets</span>
+          <span class="badge">JDBC</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-database"></i> Database</h3>
+        <div class="badge-row">
+          <span class="badge">SQL</span>
+          <span class="badge">MySQL</span>
+          <span class="badge">DBMS Concepts</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Concepts</h3>
+        <div class="badge-row">
+          <span class="badge">Git</span>
+          <span class="badge">GitHub</span>
+          <span class="badge">OOP</span>
+          <span class="badge">Operating Systems</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-people-group"></i> Soft Skills</h3>
+        <div class="badge-row">
+          <span class="badge">Teamwork</span>
+          <span class="badge">Communication</span>
+          <span class="badge">Time Management</span>
+          <span class="badge">Critical Thinking</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="section-label">// 03 projects</p>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-sub">A selection of applications I've designed, built, and shipped.</p>
+
+    <div class="projects-grid" data-aos>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <span class="project-date">May 2024</span>
+        </div>
+        <h3 class="project-title">E-Commerce Grocery System</h3>
+        <p class="project-desc">
+          A responsive e-commerce web application with user authentication, dynamic product
+          listings, and cart management built on JSP/Servlets, with a relational MySQL schema
+          designed for transactional integrity.
+        </p>
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          <span class="tag">Bootstrap</span><span class="tag">MySQL</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/smritikanachatterjee01/Grocery-Web" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a> 
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <span class="project-date">Mar 2025</span>
+        </div>
+        <h3 class="project-title">Fleet Operations Management System</h3>
+        <p class="project-desc">
+          A Java Swing desktop application with JDBC–MySQL integration for centralized vehicle
+          tracking and maintenance management, using parameterized SQL queries to prevent
+          injection and an optimized schema for fast retrieval.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Java Swing</span><span class="tag">MySQL</span><span class="tag">JDBC</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/smritikanachatterjee01/Fleet-Management" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a> 
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <span class="project-date">Jul 2025</span>
+        </div>
+        <h3 class="project-title">Real-Time Facial Emotion Recognition</h3>
+        <p class="project-desc">
+          A CNN-based system that recognizes human emotions from live video streams using
+          OpenCV Haar Cascade for facial detection, trained with TensorFlow and Keras using
+          grayscale normalization and image preprocessing.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/smritikanachatterjee01/EMOTION-DETECTION" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a> 
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <span class="project-date">Jan 2026</span>
+        </div>
+        <h3 class="project-title">News Aggregator Web Application</h3>
+        <p class="project-desc">
+          A single-page news platform consuming live data, with seamless navigation via React
+          Router and infinite scrolling. Built around reusable, scalable UI components.
+        </p>
+        <div class="project-tags">
+          <span class="tag">React.js</span><span class="tag">NewsAPI</span><span class="tag">Bootstrap</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/smritikanachatterjee01/News-App" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a> 
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fa-solid fa-cloud-sun"></i></div>
+          <span class="project-date">Mar 2026</span>
+        </div>
+        <h3 class="project-title">Weather Forecast Web Application</h3>
+        <p class="project-desc">
+          A React.js + Vite weather app delivering real-time weather, air quality, and multi-day
+          forecasts via external APIs, with modular components, async state handling, and
+          graceful loading/error states.
+        </p>
+        <div class="project-tags">
+          <span class="tag">React.js</span><span class="tag">Vite</span><span class="tag">REST APIs</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/smritikanachatterjee01/Weather-App" target="_blank" class="btn-link"><i class="fa-brands fa-github"></i> GitHub</a> 
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="experience">
+  <div class="section-inner">
+    <p class="section-label">// 04 experience</p>
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline" data-aos>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content card-surface">
+          <div class="timeline-head">
+            <h3>Web Development Intern</h3>
+            <span class="timeline-date">June 2026 – Present</span>
+          </div>
+          <p class="timeline-org"><i class="fa-solid fa-building"></i> Pinnacle Labs &middot; Remote</p>
+          <ul class="timeline-list">
+            <li>Developed responsive web pages and reusable UI components using React.js, Tailwind CSS, Bootstrap, and JavaScript (ES6+), ensuring cross-browser compatibility and a smooth user experience.</li>
+            <li>Integrated REST APIs to fetch and display dynamic data, collaborated with the team using Git/GitHub, and wrote clean, maintainable frontend code following responsive design best practices.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <div class="section-inner">
+    <p class="section-label">// 05 education</p>
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline" data-aos>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content card-surface">
+          <div class="timeline-head">
+            <h3>Master of Computer Applications (MCA)</h3>
+            <span class="timeline-date">Aug 2024 – Jul 2026</span>
+          </div>
+          <p class="timeline-org"><i class="fa-solid fa-graduation-cap"></i> Institute of Engineering and Management, Kolkata</p>
+          <p class="timeline-grade">CGPA: 8.66</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content card-surface">
+          <div class="timeline-head">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <span class="timeline-date">Aug 2021 – Jul 2024</span>
+          </div>
+          <p class="timeline-org"><i class="fa-solid fa-graduation-cap"></i> Techno Main, Salt Lake (MAKAUT)</p>
+          <p class="timeline-grade">CGPA: 8.19</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="certifications">
+  <div class="section-inner">
+    <p class="section-label">// 06 certifications</p>
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="certs-grid" data-aos>
+      
+      <a href="https://www.coursera.org/account/accomplishments/verify/JZ9HFDQ0ARPQ" class="cert-card" target="_blank" rel="noopener">
+        <div class="cert-icon"><i class="fa-brands fa-java"></i></div>
+        <h3>Object-Oriented Programming in Java</h3>
+        <p>IBM &middot; Coursera</p>
+        <span class="cert-link">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+      
+      <a href="https://www.coursera.org/account/accomplishments/verify/V1IXFL9ONDDP" class="cert-card" target="_blank" rel="noopener">
+        <div class="cert-icon"><i class="fa-brands fa-html5"></i></div>
+        <h3>Introduction to HTML, CSS, &amp; JavaScript</h3>
+        <p>IBM &middot; Coursera</p>
+        <span class="cert-link">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+      
+      <a href="https://www.coursera.org/account/accomplishments/specialization/83D2AVX28J4A" class="cert-card" target="_blank" rel="noopener">
+        <div class="cert-icon"><i class="fa-brands fa-react"></i></div>
+        <h3>Meta React Specialization</h3>
+        <p>Meta &middot; Coursera</p>
+        <span class="cert-link">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="section-inner">
+    <p class="section-label">// 07 contact</p>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Have a role, project, or question in mind? I'd love to hear from you.</p>
+
+    <div class="contact-grid" data-aos>
+      <div class="contact-info">
+        <a href="mailto:smritikanachatterjee001@gmail.com" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">smritikanachatterjee001@gmail.com</span>
+          </div>
+        </a>
+
+        <a href="tel:+918910913434" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 89109 13434</span>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/smritikana-chatterjee-11742b272/" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">Connect with me</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/smritikanachatterjee01" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+          <div>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">View my repositories</span>
+          </div>
+        </a>
+
+        <div class="contact-item contact-item-static">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Monoharpur East, Dankuni, Hooghly, West Bengal</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form card-surface" id="contactForm">
+        <div class="form-row">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="cf-subject">Subject</label>
+          <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-row">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a bit about the opportunity or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>SC<span class="logo-bracket">/&gt;</span></a>
+    <p class="footer-text">Built by Smritikana Chatterjee &middot; © <span id="year"></span></p>
+    <div class="footer-social">
+      <a href="https://github.com/smritikanachatterjee01" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/smritikana-chatterjee-11742b272/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:smritikanachatterjee001@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
